@@ -1,0 +1,22 @@
+{
+  "name": "Block Blast",
+  "short_name": "Block Blast",
+  "description": "Собирайте блоки, очищайте линии, бейте рекорды",
+  "start_url": "/tetris/",
+  "display": "standalone",
+  "background_color": "#0a0a12",
+  "theme_color": "#0a0a12",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/tetris/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/tetris/icon-192.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

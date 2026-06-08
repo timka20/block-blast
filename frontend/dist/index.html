@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/tetris/icon-192.png" />
+    <link rel="apple-touch-icon" href="/tetris/icon-192.png" />
+    <link rel="manifest" href="/tetris/manifest.json" />
+    <meta name="theme-color" content="#0a0a12" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Block Blast</title>
+    <script type="module" crossorigin src="/tetris/assets/index-kmkbZc3Y.js"></script>
+    <link rel="stylesheet" crossorigin href="/tetris/assets/index-B8_k9QAb.css">
+  </head>
+  <body class="bg-black text-white">
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/tetris/sw.js');
+        });
+      }
+    </script>
+  </body>
+</html>
